@@ -1,0 +1,13 @@
+name: Meu Primeiro CI  # Nome do processo
+
+on: [push]            # O robô liga toda vez que você faz um "push"
+
+jobs:
+  verificar-codigo:   # O que o robô vai fazer
+  continua: windows-mais recente 
+
+  passos: 
+  _usa: ações/finalizar compra@v4
+
+  _nome: rodas teste
+    correr: echo "aqui o robô rodaria seus testes automaticos!"
